@@ -1,0 +1,30 @@
+# Naveen Rajan
+
+**Email:** naveen.rajan@example.com
+**Location:** Bengaluru, India
+**Target Role:** Software Engineer
+
+## Professional Summary
+2+ years of software engineering experience building reliable production systems.
+Strong background in Python, FastAPI, PostgreSQL, Docker, with experience across development,
+testing, deployment, and operational troubleshooting.
+
+## Skills
+Python, FastAPI, PostgreSQL, Docker, Azure, Kubernetes
+
+## Professional Experience
+TechNova Systems — Software Engineer (2 years)
+- Designed and maintained production systems using Python, FastAPI, PostgreSQL, Docker.
+- Collaborated with cross-functional teams to troubleshoot production issues and improve maintainability.
+- Implemented testing, monitoring, logging, and CI/CD practices appropriate for production workloads.
+- Developed Python services, data-processing jobs, and integration components.
+- Deployed services to Kubernetes and worked with containers, health checks, scaling, and observability.
+- Worked with Azure services for compute, storage, messaging, identity, and deployment automation.
+
+## Education
+B.Tech in Computer Science, National Institute of Technology
+
+## Additional Experience
+- Worked in Agile engineering teams and participated in code reviews.
+- Comfortable reading existing codebases and improving systems incrementally.
+- Experience diagnosing failures using logs, metrics, and reproducible test cases.

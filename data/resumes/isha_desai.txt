@@ -1,0 +1,29 @@
+# Isha Desai
+
+**Email:** isha.desai@example.com
+**Location:** Bengaluru, India
+**Target Role:** Backend Engineer
+
+## Professional Summary
+5+ years of software engineering experience building reliable production systems.
+Strong background in Python, LLM, QLoRA, Hugging Face, with experience across development,
+testing, deployment, and operational troubleshooting.
+
+## Skills
+Python, LLM, QLoRA, Hugging Face, RAG, Vector Databases
+
+## Professional Experience
+InnovaSoft — Backend Engineer (5 years)
+- Designed and maintained production systems using Python, LLM, QLoRA, Hugging Face.
+- Collaborated with cross-functional teams to troubleshoot production issues and improve maintainability.
+- Implemented testing, monitoring, logging, and CI/CD practices appropriate for production workloads.
+- Developed Python services, data-processing jobs, and integration components.
+- Implemented retrieval-augmented generation components using embeddings and vector search.
+
+## Education
+B.E. in Information Technology, State Engineering College
+
+## Additional Experience
+- Worked in Agile engineering teams and participated in code reviews.
+- Comfortable reading existing codebases and improving systems incrementally.
+- Experience diagnosing failures using logs, metrics, and reproducible test cases.

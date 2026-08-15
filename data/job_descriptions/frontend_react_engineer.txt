@@ -1,0 +1,25 @@
+# Frontend Engineer (React)
+
+## About the Role
+We are seeking a Frontend Engineer to craft fast, accessible, and delightful
+web experiences. You will collaborate with designers and backend engineers to
+ship features that users love.
+
+## Must-Have Requirements
+- 3+ years of experience with JavaScript
+- Strong experience with React and TypeScript
+- Experience with HTML, CSS, and responsive design
+- Experience consuming REST or GraphQL APIs
+
+## Responsibilities
+- Build reusable, well-tested UI components with React and TypeScript.
+- Integrate with backend APIs and manage client-side state.
+- Optimise performance, accessibility, and cross-browser compatibility.
+- Partner with UI/UX designers using Figma.
+
+## Nice to Have
+- Experience with Next.js and server-side rendering.
+- Familiarity with Node.js and build tooling.
+
+## Tech Stack
+JavaScript, TypeScript, React, Next.js, HTML, CSS, GraphQL, Node.js, Figma

@@ -1,0 +1,27 @@
+# Maya Sethi
+
+**Email:** maya.sethi@example.com
+**Location:** Bengaluru, India
+**Target Role:** Robotics Software Engineer
+
+## Professional Summary
+4+ years of software engineering experience building reliable production systems.
+Strong background in C++, ROS, Computer Vision, OpenCV, with experience across development,
+testing, deployment, and operational troubleshooting.
+
+## Skills
+C++, ROS, Computer Vision, OpenCV, Linux, Docker
+
+## Professional Experience
+BluePeak Technologies — Robotics Software Engineer (4 years)
+- Designed and maintained production systems using C++, ROS, Computer Vision, OpenCV.
+- Collaborated with cross-functional teams to troubleshoot production issues and improve maintainability.
+- Implemented testing, monitoring, logging, and CI/CD practices appropriate for production workloads.
+
+## Education
+B.E. in Information Technology, State Engineering College
+
+## Additional Experience
+- Worked in Agile engineering teams and participated in code reviews.
+- Comfortable reading existing codebases and improving systems incrementally.
+- Experience diagnosing failures using logs, metrics, and reproducible test cases.

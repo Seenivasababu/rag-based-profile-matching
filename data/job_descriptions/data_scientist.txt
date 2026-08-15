@@ -1,0 +1,25 @@
+# Data Scientist
+
+## About the Role
+Join our analytics team as a Data Scientist to turn raw data into actionable
+insight. You will build models, run experiments, and communicate findings to
+stakeholders.
+
+## Must-Have Requirements
+- 3+ years of experience with Python
+- Strong experience with Pandas, NumPy, and scikit-learn
+- Solid grounding in Statistics and experimentation
+- Experience with SQL for data analysis
+
+## Responsibilities
+- Perform exploratory data analysis and feature engineering.
+- Build and validate predictive models (classification, regression).
+- Design and analyse A/B tests.
+- Present results using visualisations (Tableau, Power BI, or matplotlib).
+
+## Nice to Have
+- Experience with Machine Learning in production.
+- Familiarity with Spark or BigQuery for large-scale data.
+
+## Tech Stack
+Python, Pandas, NumPy, scikit-learn, SQL, Tableau, Spark, BigQuery

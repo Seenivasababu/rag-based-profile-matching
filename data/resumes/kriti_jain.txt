@@ -1,0 +1,29 @@
+# Kriti Jain
+
+**Email:** kriti.jain@example.com
+**Location:** Bengaluru, India
+**Target Role:** Backend Engineer
+
+## Professional Summary
+7+ years of software engineering experience building reliable production systems.
+Strong background in Java, Spring, Azure, Event Hubs, with experience across development,
+testing, deployment, and operational troubleshooting.
+
+## Skills
+Java, Spring, Azure, Event Hubs, Terraform, Kubernetes
+
+## Professional Experience
+CloudWorks India — Backend Engineer (7 years)
+- Designed and maintained production systems using Java, Spring, Azure, Event Hubs.
+- Collaborated with cross-functional teams to troubleshoot production issues and improve maintainability.
+- Implemented testing, monitoring, logging, and CI/CD practices appropriate for production workloads.
+- Deployed services to Kubernetes and worked with containers, health checks, scaling, and observability.
+- Worked with Azure services for compute, storage, messaging, identity, and deployment automation.
+
+## Education
+B.Sc. in Computer Science, University of Technology
+
+## Additional Experience
+- Worked in Agile engineering teams and participated in code reviews.
+- Comfortable reading existing codebases and improving systems incrementally.
+- Experience diagnosing failures using logs, metrics, and reproducible test cases.

@@ -1,0 +1,29 @@
+# Ananya Iyer
+
+**Email:** ananya.iyer@example.com
+**Location:** Bengaluru, India
+**Target Role:** Machine Learning Engineer
+
+## Professional Summary
+2+ years of software engineering experience building reliable production systems.
+Strong background in Python, Machine Learning, scikit-learn, Pandas, with experience across development,
+testing, deployment, and operational troubleshooting.
+
+## Skills
+Python, Machine Learning, scikit-learn, Pandas, SQL, AWS
+
+## Professional Experience
+CloudWorks India — Machine Learning Engineer (2 years)
+- Designed and maintained production systems using Python, Machine Learning, scikit-learn, Pandas.
+- Collaborated with cross-functional teams to troubleshoot production issues and improve maintainability.
+- Implemented testing, monitoring, logging, and CI/CD practices appropriate for production workloads.
+- Developed Python services, data-processing jobs, and integration components.
+- Built machine-learning or NLP pipelines including feature preparation, evaluation, and inference.
+
+## Education
+B.E. in Information Technology, State Engineering College
+
+## Additional Experience
+- Worked in Agile engineering teams and participated in code reviews.
+- Comfortable reading existing codebases and improving systems incrementally.
+- Experience diagnosing failures using logs, metrics, and reproducible test cases.

@@ -1,0 +1,30 @@
+# Dev Ghosh
+
+**Email:** dev.ghosh@example.com
+**Location:** Bengaluru, India
+**Target Role:** Software Engineer
+
+## Professional Summary
+6+ years of software engineering experience building reliable production systems.
+Strong background in Python, PyTorch, Transformers, NLP, with experience across development,
+testing, deployment, and operational troubleshooting.
+
+## Skills
+Python, PyTorch, Transformers, NLP, RAG, FAISS
+
+## Professional Experience
+Vertex Mobility — Software Engineer (6 years)
+- Designed and maintained production systems using Python, PyTorch, Transformers, NLP.
+- Collaborated with cross-functional teams to troubleshoot production issues and improve maintainability.
+- Implemented testing, monitoring, logging, and CI/CD practices appropriate for production workloads.
+- Developed Python services, data-processing jobs, and integration components.
+- Built machine-learning or NLP pipelines including feature preparation, evaluation, and inference.
+- Implemented retrieval-augmented generation components using embeddings and vector search.
+
+## Education
+B.Tech in Computer Science, National Institute of Technology
+
+## Additional Experience
+- Worked in Agile engineering teams and participated in code reviews.
+- Comfortable reading existing codebases and improving systems incrementally.
+- Experience diagnosing failures using logs, metrics, and reproducible test cases.

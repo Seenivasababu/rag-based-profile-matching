@@ -1,0 +1,25 @@
+# Senior Machine Learning Engineer
+
+## About the Role
+We are hiring a Senior Machine Learning Engineer to design, build, and deploy
+production ML systems. You will own the full lifecycle from data pipelines to
+model serving, working closely with data scientists and platform teams.
+
+## Must-Have Requirements
+- 5+ years of experience with Python
+- 3+ years of experience with Machine Learning in production
+- Strong experience with PyTorch or TensorFlow
+- Experience deploying models with Docker and Kubernetes
+
+## Responsibilities
+- Build and maintain training and inference pipelines.
+- Deploy deep learning and NLP models to production on AWS.
+- Optimise model latency and throughput for real-time serving.
+- Collaborate on MLOps practices: CI/CD, monitoring, and reproducibility.
+
+## Nice to Have
+- Experience with LLMs, RAG, LangChain, or Hugging Face Transformers.
+- Familiarity with Spark, Airflow, and feature stores.
+
+## Tech Stack
+Python, PyTorch, TensorFlow, scikit-learn, Docker, Kubernetes, AWS, Airflow

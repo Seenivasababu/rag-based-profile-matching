@@ -1,0 +1,25 @@
+# DevOps / Cloud Engineer
+
+## About the Role
+We need a DevOps Engineer to automate our infrastructure and keep our platform
+reliable, secure, and scalable. You will own CI/CD, observability, and cloud
+provisioning.
+
+## Must-Have Requirements
+- 4+ years of experience with AWS or Azure or GCP
+- Strong experience with Docker and Kubernetes
+- Experience with Terraform or Ansible for infrastructure as code
+- Experience building CI/CD pipelines (Jenkins, GitHub Actions)
+
+## Responsibilities
+- Provision and manage cloud infrastructure with Terraform.
+- Operate Kubernetes clusters and container workloads.
+- Build CI/CD pipelines and automate deployments.
+- Set up monitoring and alerting with Prometheus and Grafana.
+
+## Nice to Have
+- Scripting in Python or Bash.
+- Experience with Linux administration and networking.
+
+## Tech Stack
+AWS, Azure, Docker, Kubernetes, Terraform, Ansible, Jenkins, Prometheus, Grafana

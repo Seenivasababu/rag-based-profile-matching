@@ -1,0 +1,30 @@
+# Varun Chandra
+
+**Email:** varun.chandra@example.com
+**Location:** Bengaluru, India
+**Target Role:** Software Engineer
+
+## Professional Summary
+5+ years of software engineering experience building reliable production systems.
+Strong background in Python, Databricks, Spark, Azure, with experience across development,
+testing, deployment, and operational troubleshooting.
+
+## Skills
+Python, Databricks, Spark, Azure, SQL, Airflow
+
+## Professional Experience
+TechNova Systems — Software Engineer (5 years)
+- Designed and maintained production systems using Python, Databricks, Spark, Azure.
+- Collaborated with cross-functional teams to troubleshoot production issues and improve maintainability.
+- Implemented testing, monitoring, logging, and CI/CD practices appropriate for production workloads.
+- Developed Python services, data-processing jobs, and integration components.
+- Worked with Azure services for compute, storage, messaging, identity, and deployment automation.
+- Built Spark and Databricks data pipelines for transformation and analytics workloads.
+
+## Education
+M.Tech in Computer Science, Institute of Technology
+
+## Additional Experience
+- Worked in Agile engineering teams and participated in code reviews.
+- Comfortable reading existing codebases and improving systems incrementally.
+- Experience diagnosing failures using logs, metrics, and reproducible test cases.

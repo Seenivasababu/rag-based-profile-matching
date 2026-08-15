@@ -1,0 +1,29 @@
+# Riya Khan
+
+**Email:** riya.khan@example.com
+**Location:** Bengaluru, India
+**Target Role:** Software Engineer
+
+## Professional Summary
+6+ years of software engineering experience building reliable production systems.
+Strong background in SQL, Power BI, Python, Databricks, with experience across development,
+testing, deployment, and operational troubleshooting.
+
+## Skills
+SQL, Power BI, Python, Databricks, ETL, Azure Data Factory
+
+## Professional Experience
+BluePeak Technologies — Software Engineer (6 years)
+- Designed and maintained production systems using SQL, Power BI, Python, Databricks.
+- Collaborated with cross-functional teams to troubleshoot production issues and improve maintainability.
+- Implemented testing, monitoring, logging, and CI/CD practices appropriate for production workloads.
+- Developed Python services, data-processing jobs, and integration components.
+- Built Spark and Databricks data pipelines for transformation and analytics workloads.
+
+## Education
+B.Sc. in Computer Science, University of Technology
+
+## Additional Experience
+- Worked in Agile engineering teams and participated in code reviews.
+- Comfortable reading existing codebases and improving systems incrementally.
+- Experience diagnosing failures using logs, metrics, and reproducible test cases.

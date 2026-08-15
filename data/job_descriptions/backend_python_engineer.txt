@@ -1,0 +1,25 @@
+# Backend Software Engineer (Python)
+
+## About the Role
+We are looking for a Backend Software Engineer to build scalable, reliable APIs
+and services that power our customer-facing products. You will work in an Agile
+team and own features end to end.
+
+## Must-Have Requirements
+- 3+ years of experience with Python
+- Strong experience building REST APIs with FastAPI or Django or Flask
+- Experience with PostgreSQL or MySQL
+- Experience with Docker and CI/CD
+
+## Responsibilities
+- Design and implement microservices and RESTful APIs.
+- Model relational data and write performant SQL queries.
+- Containerise services with Docker and deploy to Kubernetes.
+- Write automated tests and participate in code reviews.
+
+## Nice to Have
+- Experience with Redis, Kafka, or message queues.
+- Exposure to AWS or GCP cloud services.
+
+## Tech Stack
+Python, FastAPI, Django, PostgreSQL, Redis, Docker, Kubernetes, AWS

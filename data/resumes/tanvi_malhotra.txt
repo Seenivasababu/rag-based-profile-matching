@@ -1,0 +1,27 @@
+# Tanvi Malhotra
+
+**Email:** tanvi.malhotra@example.com
+**Location:** Bengaluru, India
+**Target Role:** Full Stack Engineer
+
+## Professional Summary
+7+ years of software engineering experience building reliable production systems.
+Strong background in React, TypeScript, Node.js, MongoDB, with experience across development,
+testing, deployment, and operational troubleshooting.
+
+## Skills
+React, TypeScript, Node.js, MongoDB, AWS, Docker
+
+## Professional Experience
+InnovaSoft — Full Stack Engineer (7 years)
+- Designed and maintained production systems using React, TypeScript, Node.js, MongoDB.
+- Collaborated with cross-functional teams to troubleshoot production issues and improve maintainability.
+- Implemented testing, monitoring, logging, and CI/CD practices appropriate for production workloads.
+
+## Education
+B.Sc. in Computer Science, University of Technology
+
+## Additional Experience
+- Worked in Agile engineering teams and participated in code reviews.
+- Comfortable reading existing codebases and improving systems incrementally.
+- Experience diagnosing failures using logs, metrics, and reproducible test cases.

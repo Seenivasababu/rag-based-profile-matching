@@ -1,0 +1,39 @@
+{
+  "senior_ml_engineer": [
+    "ananya_iyer.txt",
+    "shreya_saxena.txt",
+    "sneha_mehta.txt",
+    "dev_ghosh.txt",
+    "ishaan_nair.txt",
+    "siddharth_pillai.txt",
+    "isha_desai.txt",
+    "nisha_kapoor.txt"
+  ],
+  "backend_python_engineer": [
+    "aarav_sharma.txt",
+    "naveen_rajan.txt",
+    "rahul_das.txt"
+  ],
+  "data_scientist": [
+    "ananya_iyer.txt",
+    "shreya_saxena.txt",
+    "sneha_mehta.txt",
+    "rohan_gupta.txt",
+    "sanjay_ahuja.txt",
+    "varun_chandra.txt"
+  ],
+  "devops_cloud_engineer": [
+    "manish_shah.txt",
+    "vikram_rao.txt",
+    "aditi_bhat.txt",
+    "kriti_jain.txt",
+    "meera_verma.txt"
+  ],
+  "frontend_react_engineer": [
+    "aditya_joshi.txt",
+    "akash_thomas.txt",
+    "diya_reddy.txt",
+    "neha_kulkarni.txt",
+    "tanvi_malhotra.txt"
+  ]
+}
